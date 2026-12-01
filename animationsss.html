@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .p{
+            height: 150px;
+            width: 150px;
+            background-color: yellow;
+            border: 2px solid green;
+            /* animation-name: animation1; */
+            animation-duration: 5s;
+            /* animation-delay : 0s;
+            animation-iteration-count: infinite; */
+            animation-fill-mode: forwards;
+            /* animation-timing-function: linear;
+            animation-direction: alternate; */
+
+            /* animation: animation1 10s linear 2s infinite alternate; */
+            animation: animation1 5s, animation2 3s;
+
+        }
+        @keyframes animation1
+        {
+            from{
+                background-color: blue;
+                transform: translateX(0px);
+            } 
+            
+            to{
+                background-color: red;
+                transform: translateX(400px);
+            } 
+        } 
+        @keyframes animation2
+        {
+            0%{
+                background-color: yellow;
+                rotate: 0deg;
+                position: relative;
+                left: 0px;
+                top: 0px;
+            }
+            25%{
+                background-color: red;
+                rotate:180deg;
+                position: relative;
+                left: 400px;
+                top: 0px;
+            }
+            50%{
+                background-color: aqua;
+                rotate: 360deg;
+                position: relative;
+                left: 400px;
+                top: 400px;
+            }
+            75%{
+                background-color: red;
+                rotate: 540deg;
+                position: relative;
+                left: 0px;
+                top: 400px;
+
+            }
+            100%{
+                background-color: yellow;
+                rotate: 720deg;
+                position: relative;
+                left: 0px;
+                top: 0px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="p">
+        
+        
+    </div>
+</body>
+</html>

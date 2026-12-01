@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div.box{
+            width: 150px;
+            height: 100px;
+            background-color: lightgreen;
+            padding: 10px;
+            position: absolute;
+        }
+        div.box1{
+            position: absolute;
+            background-color: lightblue;
+            left:40px;
+            top: 60px;
+            z-index: 1;
+        }
+        div.box2{
+            position: absolute;
+            background-color: pink;
+            left: 100px;
+            top: 100px;
+            z-index: 3;
+        }
+        .box3{
+            position: absolute;
+            background-color: lightgreen;
+            left: 160px;
+            top: 140px;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+   <h2>position absolute</h2>
+   <div class="box box1">This is a div box number 1</div>
+   <div class="box box2">This is a div box number 2</div>
+   <div class="box box3">This is a div box number 3</div> 
+</body>
+</html>

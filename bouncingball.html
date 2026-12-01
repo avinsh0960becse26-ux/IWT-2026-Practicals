@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .p{
+        border-radius:200px;
+        width: 200px;
+        height:200px;
+        background-color: red;
+        animation-name: animation1;
+        animation-duration:3s;
+        animation-iteration-count: infinite; 
+        
+    }
+    @keyframes animation1
+    {
+        0%{
+            position: relative;
+            top:0px;
+            left:0px;
+        }
+        20%{
+            position: relative;
+            top: 790px;
+            left:400px;
+        }
+        40%{
+            position: relative;
+            top:0px;
+            left:800px;
+
+    
+        }
+        60%{
+            position:relative;
+            top:790px;
+            left:1200px;
+        }
+        80%{
+            top:0px;
+            left: 1700px;
+            position:relative;
+        }
+        100%{
+            top:400px;
+            left:840px;
+            position:relative;
+        }
+    }
+</style>
+<body>
+    <div class="p"></div>
+</body>
+</html>

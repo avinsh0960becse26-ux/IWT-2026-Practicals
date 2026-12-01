@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     .p{
+            width: 100px;
+            height: 100px;
+            background-color: grey;
+            border: 1px solid pink; 
+            
+            /* transition-property: width, height, background-color;
+            transition-duration: 5s;
+            transition-delay: 0s;
+            transition-timing-function: linear; */
+
+            transition: width 5s ease-in-out 2s;
+
+     } 
+     .p:hover{
+        background-color: lightblue;
+        width: 500px;   
+        
+     }
+</style>
+<body>
+    <div class="p">
+        1234
+    </div>
+</body>
+</html>

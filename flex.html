@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .p{
+            flex-direction: row;
+            display: flex;
+        }
+        .one
+        {
+            display : block;
+            flex-direction: column;
+            background-color: red;
+            width: 80px;
+            height: 80px;
+            order: 1;
+            padding: 10px;
+            
+
+        }
+        .a{
+            background-color: green;
+            width: 80px;
+            
+        }
+        .b{
+            background-color: blue;
+            width: 80px;
+            
+            
+        }
+        .two{
+            background-color: green;
+            width: 100px;
+            height: 100px;
+            order: 3;
+        } 
+        .three{
+            background-color: blue;
+            width: 100px;
+            height: 100px;
+            order: 2;
+        }  
+    </style>
+</head>
+<body>
+    <div class="p">
+        <div class="one">1
+            <div class="a">a</div>
+            <div class="b">b</div>
+        </div>
+        <div class="two">2</div>
+        <div class="three">3</div>
+    </div>
+</body>
+</html>
